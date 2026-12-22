@@ -1,48 +1,74 @@
-# Specifications Locked
+<div align="center">
 
-🚀 **Building Sustainable Web3 Solutions**
+<img src="https://raw.githubusercontent.com/SpecLock/.github/main/profile/banner.svg" alt="SpecLock — Building Sustainable Web3 Solutions" width="100%" />
 
-## About Us
-Specifications Locked is an **open-source, for-profit Web3 organization** dedicated to developing innovative and sustainable decentralized applications (DApps) and blockchain projects. Our name reflects the core principle of blockchain immutability—once something is recorded, it remains permanently secured and unchangeable.
+# Specifications Locked · SpecLock
+
+**Building Sustainable Web3 Solutions.**
+
+[![Web3](https://img.shields.io/badge/Web3-Open%20Source-6366f1?style=for-the-badge&logo=ethereum&logoColor=white)](#-about-us)
+[![Avalanche](https://img.shields.io/badge/Avalanche-Blockchain-e84142?style=for-the-badge&logo=avalanche&logoColor=white)](#-tech-stack)
+[![Solidity](https://img.shields.io/badge/Solidity-Smart%20Contracts-363636?style=for-the-badge&logo=solidity&logoColor=white)](#-tech-stack)
+[![MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](#-license)
+[![Contributions](https://img.shields.io/badge/Contributions-Welcome-f472b6?style=for-the-badge&logo=git&logoColor=white)](#-get-involved)
+
+</div>
+
+---
+
+## 🔐 About Us
+
+**Specifications Locked** is an **open-source, for-profit Web3 organization** dedicated to developing innovative and sustainable decentralized applications (DApps) and blockchain projects. Our name reflects the core principle of blockchain immutability — once something is recorded, it remains permanently secured and unchangeable.
 
 We bridge the gap between **open-source transparency** and **profitable, scalable solutions**, ensuring long-term viability in the evolving Web3 ecosystem.
 
-## Our Mission
-- 🌍 Create **sustainable and decentralized** solutions.
-- 🔒 Ensure **immutability, security, and transparency** in all projects.
-- ⚡ Innovate in **blockchain, smart contracts, and DApps**.
-- 🤝 Foster an **open-source and collaborative** development environment.
+## 🎯 Our Mission
 
-## Get Involved
-We are always looking for contributors, developers, and visionaries to help build the future of Web3. Here’s how you can join us:
+| | Mission |
+| --- | --- |
+| 🌍 | Create **sustainable and decentralized** solutions. |
+| 🔒 | Ensure **immutability, security, and transparency** in all projects. |
+| ⚡ | Innovate in **blockchain, smart contracts, and DApps**. |
+| 🤝 | Foster an **open-source and collaborative** development environment. |
 
-1. **Fork & Star** ⭐ this repository to show support.
-2. **Explore Our Projects** 🚀 - Check out our ongoing initiatives in the repositories.
-3. **Contribute** 🛠️ - Open an issue, submit a pull request, or discuss new ideas.
-4. **Join the Community** 🤝 - Connect with us on Discord, Twitter, and other social platforms.
+## 🚀 Projects
 
-## Tech Stack
-- **Blockchain**: Avalanche
-- **Smart Contracts**: Solidity
-- **Backend**: Node.js, Python, Go
-- **Frontend**: React, Next.js
-- **Infrastructure**: IPFS, The Graph
+| Project | What it is | Stack | Link |
+| --- | --- | --- | --- |
+| 🔐 **[SpeckLock](https://github.com/SpecLock/SpeckLock)** | Decentralized project management platform on Avalanche: smart contracts manage milestones, payments and deliverables between clients and developers. | React · TypeScript · Tailwind · ethers.js | [App](https://specklock.netlify.app/) |
+| 🏭 **[ProjectFactory](https://github.com/SpecLock/ProjectFactory)** | Solidity project management system: create projects with milestones that owners can add, complete and approve. | Solidity | [Contract](https://testnet.snowtrace.io/address/0x433e3B673B4Edf8D02A3b7A38600eBa1cD6C22C7) |
+| ⛓️ **[SpecificationsChains](https://github.com/SpecLock/SpecificationsChains)** | Fork of Avalanche's starter kit for creating a custom subnet, following Avalanche Academy courses. | Avalanche · Solidity | [Repo](https://github.com/SpecLock/SpecificationsChains) |
 
-## License
+## 🤝 Get Involved
+
+We are always looking for contributors, developers, and visionaries to help build the future of Web3:
+
+1. ⭐ **Fork & Star** our repositories to show support.
+2. 🚀 **Explore our projects** and check out ongoing initiatives.
+3. 🛠️ **Contribute** — open an issue, submit a pull request, or discuss new ideas in [Discussions](https://github.com/orgs/SpecLock/discussions).
+4. 🌐 **Join the community** — connect with us on Discord, Twitter, and other social platforms.
+
+## 🧰 Tech Stack
+
+![Avalanche](https://img.shields.io/badge/Avalanche-E84142?style=flat-square&logo=avalanche&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
+![The Graph](https://img.shields.io/badge/The_Graph-6747ED?style=flat-square&logo=thegraph&logoColor=white)
+
+## 📄 License
+
 All our open-source projects are released under the **MIT License**, unless stated otherwise.
 
 ---
 
-**Specifications Locked** - *Once recorded, forever secured.* 🔐
+<div align="center">
 
+**Specifications Locked** — *Once recorded, forever secured.* 🔐
 
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+</div>
